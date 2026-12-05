@@ -56,6 +56,57 @@
 
 ###
 
+<h2 align="center">Featured Projects</h2>
+
+###
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mansoorkhateeb/khraycorder-rust">🎬 khraycorder</a></h3>
+      A lean screen recorder for Windows in <b>Rust</b>. Zero-copy GPU pipeline, Intel Quick Sync encoding and a replay buffer, at about 1% CPU while recording.<br><br>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/Direct3D_11-0078D6?style=flat-square&logo=windows&logoColor=white" /> <a href="https://github.com/mansoorkhateeb/khraycorder-rust/releases/latest"><img src="https://img.shields.io/github/v/release/mansoorkhateeb/khraycorder-rust?style=flat-square&label=download" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mansoorkhateeb/CodeMemory">🧠 CodeMemory</a></h3>
+      A hierarchical memory layer for GitHub repos. Indexes code, PRs and issues into a tree and answers questions with token-budgeted retrieval. Includes VS Code and Chrome extensions.<br><br>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/RAG-ChromaDB-FF6B6B?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mansoorkhateeb/khetdoctor">🌾 Krishi Mitr</a></h3>
+      A farmer's assistant app: soil-card OCR, fertiliser advice, smart irrigation, and NDVI crop-health and pest maps, in English, Hindi and Kannada.<br><br>
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mansoorkhateeb/khraydesigner">🎨 KHRAY Client Manager</a></h3>
+      An all-in-one client, project, payment and PDF-receipt manager for freelance graphic designers.<br><br>
+      <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mansoorkhateeb/watchtogether">📺 WatchTogether</a></h3>
+      Watch YouTube, video files and torrents in sync with friends, with rooms and live chat.<br><br>
+      <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" /> <img src="https://img.shields.io/badge/WebTorrent-1F2937?style=flat-square" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mansoorkhateeb/redis-clone-js">🟥 redis-clone-js</a></h3>
+      A Redis-compatible server from scratch in Node.js: RESP over TCP, GET/SET with expiry. Zero dependencies.<br><br>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/TCP-RESP-DC382D?style=flat-square&logo=redis&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  More: <a href="https://github.com/mansoorkhateeb/ecdsa-transaction-simulator">🔐 ECDSA Transaction Simulator</a> ·
+  <a href="https://github.com/mansoorkhateeb/note-mark">📝 NoteMark</a> ·
+  <a href="https://mansoorkhateeb.github.io/odin-landing-page/">🛬 Odin Landing Page (live)</a>
+</p>
+
+###
+
 <h2 align="center">My Stats</h2>
 
 ###
@@ -82,7 +133,7 @@
 ###
 
 <div align="center">
-  <a href="youtube.com/@khray" target="_blank">
+  <a href="https://www.youtube.com/@khray" target="_blank">
     <img src="https://img.shields.io/static/v1?message=@khray&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
   </a>
   <a href="https://www.instagram.com/_mansoor.khateeb_/" target="_blank">
